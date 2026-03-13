@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Station 31 Kitchen | Chelsea, Alabama</title>
+  <meta
+    name="description"
+    content="Station 31 Kitchen is a welcoming Chelsea restaurant known for crowd-pleasing comfort food, fried favorites, brunch energy, and memorable neighborhood hospitality."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=DM+Sans:wght@400;500;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-bg" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Station 31 Kitchen home">
+      <span class="brand-badge brand-badge-text">ST</span>
+      <span class="brand-copy">
+        <strong>Station 31 Kitchen</strong>
+        <span>Chelsea, Alabama</span>
+      </span>
+    </a>
+
+    <button
+      class="nav-toggle"
+      type="button"
+      aria-expanded="false"
+      aria-controls="site-nav"
+      aria-label="Toggle navigation"
+    >
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="site-nav" id="site-nav">
+      <a href="#about">About</a>
+      <a href="#menu">Menu</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#events">Specials</a>
+      <a href="#testimonials">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle color theme">
+        <span class="theme-toggle-track">
+          <span class="theme-toggle-thumb"></span>
+        </span>
+        <span class="theme-toggle-label">Dark mode</span>
+      </button>
+      <a class="button button-outline" href="tel:+12056772158">Call</a>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero section">
+      <div class="hero-copy">
+        <p class="eyebrow" id="hero-location">Chelsea, Alabama</p>
+        <h1 id="hero-title">A polished neighborhood table with easy charm and craveable Southern comfort.</h1>
+        <p class="hero-text" id="hero-description"></p>
+        <div class="hero-actions">
+          <a class="button" href="#reservation">Request a Table</a>
+          <a class="button button-outline" href="#menu">View Menu</a>
+        </div>
+        <ul class="hero-metrics" id="hero-metrics" aria-label="Restaurant quick facts"></ul>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-image-card hero-image-main" id="hero-image-main">
+          <div class="hero-logo-plaque" aria-label="Station 31 Kitchen logo treatment">
+            <span class="plaque-top">Chelsea</span>
+            <strong>Station 31</strong>
+            <span class="plaque-script">Kitchen</span>
+            <span class="plaque-bottom">Alabama</span>
+          </div>
+          <div class="hero-overlay-card">
+            <p>Tonight's mood</p>
+            <strong id="hero-specialty">Fried Green Tomato Chips</strong>
+            <span>Signature comfort plates and a lively local crowd.</span>
+          </div>
+        </div>
+        <div class="hero-image-card hero-image-accent" id="hero-image-accent"></div>
+      </div>
+    </section>
+
+    <section class="story-strip section">
+      <article>
+        <span>01</span>
+        <h2>Warm hospitality with a made-for-Chelsea feel.</h2>
+        <p>Built to feel polished without losing approachability, Station 31 brings people together over generous plates, familiar flavors, and a room that always feels active.</p>
+      </article>
+      <article>
+        <span>02</span>
+        <h2>Comfort food anchored by local favorites.</h2>
+        <p>From fried mushrooms to crowd-pleasing starters and hearty mains, the kitchen leans into dishes that are satisfying, shareable, and easy to come back for.</p>
+      </article>
+      <article>
+        <span>03</span>
+        <h2>Designed for lunch meetups, dinners, and weekends out.</h2>
+        <p>The experience works just as well for a quick bite as it does for brunch plans, live music nights, and relaxed evenings with friends.</p>
+      </article>
+    </section>
+
+    <section class="section about-grid" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">About</p>
+        <h2>The kind of restaurant that feels elevated without ever feeling distant.</h2>
+      </div>
+      <div class="about-panels">
+        <article class="panel">
+          <h3>Our Story</h3>
+          <p id="about-story"></p>
+        </article>
+        <article class="panel">
+          <h3>Chef Inspiration</h3>
+          <p id="about-chef"></p>
+        </article>
+        <article class="panel panel-highlight">
+          <h3>Cuisine</h3>
+          <p id="about-cuisine"></p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section menu-section" id="menu">
+      <div class="section-heading split-heading">
+        <div>
+          <p class="eyebrow">Menu</p>
+          <h2>Signature comfort plates, starters, and house favorites.</h2>
+        </div>
+        <p class="section-intro">Each category is easy to customize, making this layout reusable for any restaurant while still feeling tailored to Station 31 Kitchen.</p>
+      </div>
+      <div class="menu-categories" id="menu-categories"></div>
+    </section>
+
+    <section class="section gallery-section" id="gallery">
+      <div class="section-heading split-heading">
+        <div>
+          <p class="eyebrow">Gallery</p>
+          <h2>Food, atmosphere, and the rhythm of a full house.</h2>
+        </div>
+        <p class="section-intro">Use supplied photography when available or keep the same premium presentation with curated image placeholders.</p>
+      </div>
+      <div class="gallery-grid" id="gallery-grid"></div>
+    </section>
+
+    <section class="section events-section" id="events">
+      <div class="section-heading">
+        <p class="eyebrow">Events & Specials</p>
+        <h2>Reasons to come back during the week, not just the weekend.</h2>
+      </div>
+      <div class="event-cards" id="event-cards"></div>
+    </section>
+
+    <section class="section reservation-section" id="reservation">
+      <div class="reservation-copy">
+        <p class="eyebrow">Reservations</p>
+        <h2>Book a table for a casual lunch, a date night, or your next group dinner.</h2>
+        <p>Use the form for reservation requests and follow up by phone for same-day seating. The interaction is front-end ready and easy to wire into your preferred booking workflow.</p>
+        <div class="reservation-details">
+          <div>
+            <span>Phone</span>
+            <a href="tel:+12056772158">(205) 677-2158</a>
+          </div>
+          <div>
+            <span>Hours</span>
+            <p id="hours-summary"></p>
+          </div>
+        </div>
+      </div>
+      <form class="reservation-form" id="reservation-form">
+        <label>
+          Name
+          <input type="text" name="name" placeholder="Your full name" required>
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" placeholder="you@example.com" required>
+        </label>
+        <label>
+          Phone
+          <input type="tel" name="phone" placeholder="(205) 555-1234" required>
+        </label>
+        <label>
+          Date
+          <input type="date" name="date" required>
+        </label>
+        <label>
+          Time
+          <input type="time" name="time" required>
+        </label>
+        <label>
+          Guests
+          <select name="guests" required>
+            <option value="">Select guests</option>
+            <option>1 guest</option>
+            <option>2 guests</option>
+            <option>3 guests</option>
+            <option>4 guests</option>
+            <option>5 guests</option>
+            <option>6+ guests</option>
+          </select>
+        </label>
+        <button class="button" type="submit">Request Reservation</button>
+        <p class="form-note" id="form-note">We will confirm availability by phone or email.</p>
+      </form>
+    </section>
+
+    <section class="section testimonials-section" id="testimonials">
+      <div class="section-heading">
+        <p class="eyebrow">Testimonials</p>
+        <h2>What guests already appreciate about the experience.</h2>
+      </div>
+      <div class="testimonial-grid" id="testimonial-grid"></div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="contact-card">
+        <div class="section-heading">
+          <p class="eyebrow">Contact</p>
+          <h2>Visit Station 31 Kitchen in Chelsea.</h2>
+        </div>
+        <div class="contact-grid">
+          <div>
+            <h3>Address</h3>
+            <p id="contact-address"></p>
+          </div>
+          <div>
+            <h3>Phone</h3>
+            <p><a href="tel:+12056772158">(205) 677-2158</a></p>
+          </div>
+          <div>
+            <h3>Email</h3>
+            <p id="contact-email">Available by phone and in person</p>
+          </div>
+          <div>
+            <h3>Opening Hours</h3>
+            <p id="contact-hours"></p>
+          </div>
+        </div>
+        <div class="social-links" id="social-links"></div>
+      </div>
+      <div class="map-frame">
+        <iframe
+          title="Station 31 Kitchen map"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=104%20Chesser%20Dr%2C%20Chelsea%2C%20AL%2035043&z=14&output=embed"
+        ></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand">
+      <strong>Station 31 Kitchen</strong>
+      <p>A modern restaurant website template with premium styling, strong mobile behavior, and restaurant details powered by a simple JavaScript data object.</p>
+    </div>
+    <div class="footer-column">
+      <h3>Quick Links</h3>
+      <a href="#about">About</a>
+      <a href="#menu">Menu</a>
+      <a href="#reservation">Reservations</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="footer-column">
+      <h3>Opening Hours</h3>
+      <p id="footer-hours"></p>
+    </div>
+    <div class="footer-column">
+      <h3>Newsletter</h3>
+      <form class="newsletter-form" id="newsletter-form">
+        <input type="email" name="newsletterEmail" placeholder="Email address" required>
+        <button class="button button-outline" type="submit">Join</button>
+      </form>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
